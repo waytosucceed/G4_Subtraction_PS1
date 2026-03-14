@@ -1,0 +1,242 @@
+{
+  "heading": "G4_Subtraction By 10, 100, and 1,000 And Subtraction Patterns",
+  "topics": [
+    {
+        "heading": "Subtraction By 10, 100, and 1,000 And Subtraction Patterns",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Sophie had 684 cereal boxes on a shelf.<br>After some time, 100 boxes were sold.<br>Find the remaining number of boxes by filling in the blank boxes:<br>684 - 100 = ______"
+    ],
+    "input": [""],
+    "answer": ["584"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Sophie had 4,729 juice bottles in the store.<br>After some time, 10 bottles were sold.<br>Find the remaining number of bottles by filling in the blank boxes:<br>4,729 - 10 = ______"
+    ],
+    "input": [""],
+    "answer": ["4719"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Sophie checks the stock of snack packets at different times.<br>Fill in the blanks to find how many snack packets are left each time:<br>7,845 - 10 = ______<br>7,845 - 100 = ______<br>7,845 - 1,000 = ______"
+    ],
+    "input": ["","",""],
+    "answer": ["7835","7745","6845"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Sophie is counting milk cartons on another shelf.<br>Fill in the blanks to find the remaining number of milk cartons:<br>9,642 - 10 = ______<br>9,642 - 100 = ______<br>9,642 - 1,000 = ______"
+    ],
+    "input": ["","",""],
+    "answer": ["9632","9542","8642"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Sophie had 4,382 biscuit packets on a shelf.<br>After some time, 50 packets were sold.<br>Find the remaining number of packets by filling in the blank boxes:<br>4,382 - 50 = ______"
+    ],
+    "input": [""],
+    "answer": ["4332"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Sophie counted 3,764 water bottles in the store.<br>After some time, 400 bottles were sold.<br>Find the remaining number of bottles by filling in the blank boxes:<br>3,764 - 400 = ______"
+    ],
+    "input": [""],
+    "answer": ["3364"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Sophie checked the stock of 8,415 rice bags in the warehouse.<br>After some time, 3,000 bags were sold.<br>Find the remaining number of rice bags by filling in the blank boxes:<br>8,415 - 3,000 = ______"
+    ],
+    "input": [""],
+    "answer": ["5415"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Sophie had 7,928 soap bars on a shelf.<br>After some time, 300 soap bars were sold.<br>Find the remaining number of soap bars by filling in the blank boxes:<br>7,928 - 300 = ______"
+    ],
+    "input": [""],
+    "answer": ["7628"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Sophie tracked how many apples were sold each hour. Fill in the missing number and complete the pattern:<br>9 - 2 = ______<br>90 - 20 = ______<br>900 - 200 = ______<br>9,000 - 2,000 = ______"
+    ],
+    "input": ["","","",""],
+    "answer": ["7","70","700","7000"]
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Every hour, Sophie recorded the number of oranges sold. Find the missing numbers to complete the subtraction pattern.<br>5 - 4 = ______<br>50 - 40 = ______<br>500 - 400 = ______<br>5,000 - 4,000 = ______"
+    ],
+    "input": ["","","",""],
+    "answer": ["1","10","100","1000"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Help Sophie complete the subtraction pattern by filling in the missing numbers:<br>7 - ______ = 6<br>70 - ______ = 60<br>700 - ______ = 600<br>7,000 - ______ = 6,000"
+    ],
+    "input": ["","","",""],
+    "answer": ["1","10","100","1000"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Snack packets are selling fast all day. Sophie records the subtraction pattern to track how many packets remain.<br>Which set completes the pattern correctly?"
+    ],
+    "options": [
+      { "text": "6, 60, 600, 6000" },
+      { "text": "5, 50, 500, 5000" },
+      { "text": "4, 40, 400, 4000" },
+      { "text": "3, 30, 300, 3000" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/4.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Juice cartons were sold at a steady rate.<br>Which of the following sets correctly completes the pattern?"
+    ],
+    "options": [
+      { "text": "6, 60, 600, 6000" },
+      { "text": "5, 50, 500, 5000" },
+      { "text": "1, 10, 100, 1000" },
+      { "text": "4, 40, 400, 4000" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Water bottles are sold every hour. Sophie records a subtraction pattern to track how many bottles remain.<br>Sophie says the missing numbers in the pattern are 6, 60, 600 and 6000.<br>Is she correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Bread loaves in the bakery are selling quickly. Sophie records a subtraction pattern to track how many loaves remain.<br>Sophie says the missing numbers in the pattern are 3, 30, 300 and 3000.<br>Is she correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/7.png"
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Soda bottles are selling fast. Sophie records a subtraction pattern to track how many bottles remain.<br>She says the missing numbers in the pattern are 3, 30, 300 and 3000.<br>Is her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Sophie tracked the number of items sold in a subtraction pattern.<br>She says the missing numbers in the pattern are 2, 20, 200 and 2000.<br>Is her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Sophie has 6,374 soap bars on a shelf.<br>Another box has 100 soap bars.<br>What is the difference in the number of soap bars on the shelf and in the box?"
+    ],
+    "options": [
+      { "text": "6,474" },
+      { "text": "6,374" },
+      { "text": "6,274" },
+      { "text": "6,284" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Sophie counts 4,628 juice bottles on a shelf.<br>A small crate has 10 juice bottles.<br>Find the difference in the number of juice bottles on the shelf and in the crate."
+    ],
+    "options": [
+      { "text": "4,618" },
+      { "text": "4,638" },
+      { "text": "4,528" },
+      { "text": "4,628" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Sophie counts 4,932 oranges on a shelf.<br>This is 100 more than the number of oranges in another box.<br>How many oranges are in the other box?"
+    ],
+    "options": [
+      { "text": "5,032" },
+      { "text": "4,932" },
+      { "text": "4,922" },
+      { "text": "4,832" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "Sophie finds 7,418 cereal boxes on a shelf.<br>This is 1,000 more than the number of cereal boxes in the store room.<br>How many cereal boxes are in the store room?"
+    ],
+    "options": [
+      { "text": "8,418" },
+      { "text": "6,418" },
+      { "text": "7,318" },
+      { "text": "7,408" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "Sophie counts 5,684 bread loaves on a shelf.<br>A box has 100 less bread loaves than the shelf.<br>How many bread loaves are in the box?"
+    ],
+    "options": [
+      { "text": "5,784" },
+      { "text": "5,684" },
+      { "text": "5,584" },
+      { "text": "5,674" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+      }
+  ]
+}

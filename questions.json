@@ -1,0 +1,242 @@
+{
+  "heading": "G4_Subtraction By 10, 100, and 1,000 And Subtraction Patterns",
+  "topics": [
+    {
+        "heading": "Subtraction By 10, 100, and 1,000 And Subtraction Patterns",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Solve:<br> 47 − 10 = ______"],
+    "input": [""],
+    "answer": ["37"]
+  },
+  {
+    "questionNo": 2,
+    "question": ["Solve:<br> 684 − 10 = ______"],
+    "input": [""],
+    "answer": ["674"]
+  },
+  {
+    "questionNo": 3,
+    "question": ["Subtract:<br> 942 − 100 = ______"],
+    "input": [""],
+    "answer": ["842"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["Subtract:<br> 5,634 − 1,000 = ______"],
+    "input": [""],
+    "answer": ["4634"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Sophie checks the stock of snack packets at different times.<br>Fill in the blanks to find how many snack packets are left each time:<br>7,845 - 10 = ______<br>7,845 - 100 = ______<br>7,845 - 1,000 = ______"
+    ],
+    "input": ["","",""],
+    "answer": ["7835","7745","6845"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Sophie is counting milk cartons on another shelf.<br>Fill in the blanks to find the remaining number of milk cartons:<br>9,642 - 10 = ______<br>9,642 - 100 = ______<br>9,642 - 1,000 = ______"
+    ],
+    "input": ["","",""],
+    "answer": ["9632","9542","8642"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Sophie had 4,382 biscuit packets on a shelf.<br>After some time, 50 packets were sold.<br>Find the remaining number of packets by filling in the blank boxes:<br>4,382 - 50 = ______"
+    ],
+    "input": [""],
+    "answer": ["4332"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Sophie counted 3,764 water bottles in the store.<br>After some time, 400 bottles were sold.<br>Find the remaining number of bottles by filling in the blank boxes:<br>3,764 - 400 = ______"
+    ],
+    "input": [""],
+    "answer": ["3364"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Sophie checked the stock of 8,415 rice bags in the warehouse.<br>After some time, 3,000 bags were sold.<br>Find the remaining number of rice bags by filling in the blank boxes:<br>8,415 - 3,000 = ______"
+    ],
+    "input": [""],
+    "answer": ["5415"]
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Sophie tracked how many apples were sold each hour. Fill in the missing number and complete the pattern:<br>9 - 2 = ______<br>90 - 20 = ______<br>900 - 200 = ______<br>9,000 - 2,000 = ______"
+    ],
+    "input": ["","","",""],
+    "answer": ["7","70","700","7000"]
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Every hour, Sophie recorded the number of oranges sold. Find the missing numbers to complete the subtraction pattern.<br>5 - 4 = ______<br>50 - 40 = ______<br>500 - 400 = ______<br>5,000 - 4,000 = ______"
+    ],
+    "input": ["","","",""],
+    "answer": ["1","10","100","1000"]
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Help Sophie complete the subtraction pattern by filling in the missing numbers:<br>7 - ______ = 6<br>70 - ______ = 60<br>700 - ______ = 600<br>7,000 - ______ = 6,000"
+    ],
+    "input": ["","","",""],
+    "answer": ["1","10","100","1000"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Snack packets are selling fast all day. Sophie records the subtraction pattern to track how many packets remain.<br>Which set completes the pattern correctly?"
+    ],
+    "options": [
+      { "text": "a = 6, b = 60, c = 600, d = 6000" },
+      { "text": "a = 5, b = 50, c = 500, d = 5000" },
+      { "text": "a = 4, b = 40, c = 400, d = 4000" },
+      { "text": "a = 3, b = 30, c = 300, d = 3000" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/22.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Juice cartons were sold at a steady rate.<br>Which of the following sets correctly completes the pattern?"
+    ],
+    "options": [
+      { "text": "a = 6, b = 60, c = 600, d = 6000" },
+      { "text": "a = 5, b = 50, c = 500, d = 5000" },
+      { "text": "a = 4, b = 40, c = 400, d = 4000" },
+      { "text": "a = 1, b = 10, c = 100, d = 1000" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/23.png"
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Water bottles are sold every hour. Sophie records a subtraction pattern to track how many bottles remain.<br>Sophie says the missing numbers in the pattern are 6, 60, 600 and 6000.<br>Is she correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/24.png"
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Bread loaves in the bakery are selling quickly.<br>Sophie says the missing numbers are 3, 30, 300 and 3000.<br>Is she correct?"
+    ],
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/25.png"
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Soda bottles are selling fast.<br>She says the missing numbers are 3, 30, 300 and 3000.<br>Is her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/26.png"
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "Sophie tracked the number of items sold in a subtraction pattern.<br>She says the missing numbers are 2, 20, 200 and 2000.<br>Is her statement true or false?"
+    ],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/27.png"
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Which number is 100 less than 5,734?"
+    ],
+    "options": [
+      { "text": "5,834" },
+      { "text": "5,724" },
+      { "text": "5,634" },
+      { "text": "5,744" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "Which number is 10 less than 8,461?"
+    ],
+    "options": [
+      { "text": "8,471" },
+      { "text": "8,451" },
+      { "text": "8,361" },
+      { "text": "8,460" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "Which number is 100 fewer than 7,462?"
+    ],
+    "options": [
+      { "text": "7,562" },
+      { "text": "7,362" },
+      { "text": "7,452" },
+      { "text": "7,472" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "Which number is the difference between 5,864 and 100?"
+    ],
+    "options": [
+      { "text": "5,964" },
+      { "text": "5,864" },
+      { "text": "5,764" },
+      { "text": "5,854" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "Which number is the difference between 8,539 and 1,000?"
+    ],
+    "options": [
+      { "text": "7,539" },
+      { "text": "8,439" },
+      { "text": "9,539" },
+      { "text": "8,529" }
+    ],
+    "answer": 0
+  }
+]
+
+
+
+      }
+  ]
+}
